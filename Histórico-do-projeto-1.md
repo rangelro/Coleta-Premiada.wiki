@@ -33,6 +33,22 @@
 | Planejamento de implementação de logs de auditoria para operações de banco de dados relevantes | Luis | . | . |
 ---
 
+## 🕰️ Atividades em andamento
+
+| Tarefa | Responsáveis | Nivel | Observações |
+|--------|----------------|-|--------------|
+| . | . | . | . |
+
+---
+
+## 🔚 Finalizadas
+
+| Tarefa | Responsáveis | Nivel | Observações |
+|--------|----------------|-|--------------|
+| . | . | . | . | 
+
+---
+
 ## 🧩 Próximos Passos
 
 - A DEFINIR
