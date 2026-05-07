@@ -27,7 +27,8 @@
 |--------|----------------|-|--------------|
 | Documento de requisitos, no formato de histórias usuários | . | . | . |
 | Slide | Luis | . | . |
-| Planejamento de implementação de logs de auditoria para operações de banco de dados relevantes | Luis | . | . |
+| Planejamento de implementação de logs de auditoria para operações de banco de dados relevantes | Luis | . | .  |
+| Acrescentar no documento da atividade anterior uma seçāo com o planejamento inicial dos endpoints do(s) serviço(s) | . | . | . |
 | Monitoramento com grafana | Luis | . | . |
 | Mapeamento de endpoints | Enzo| . | . |
 
@@ -39,7 +40,6 @@
 | Diagrama de casos de uso | . | . | . |
 | Representação da arquitetura de software utilizada | Rangel | . | . |
 | Definição do processo de software a ser utilizado, sendo importante detalhar como será conduzido | Rangel  | . | . |
-| Acrescentar no documento da atividade anterior uma seçāo com o planejamento inicial dos endpoints do(s) serviço(s) | Enzo| . | . |
 | Implementar endpoints de microserviço de coleta | Heitor | . | . |
 | Implementar comunicação com RabbitMQ do microserviço | Heitor | . | . |
 
