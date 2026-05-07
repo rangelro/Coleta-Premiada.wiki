@@ -1,4 +1,4 @@
-# Projeto Integrador I — Registro de Progresso
+# Projeto Integrador Distribuidos — Registro de Progresso
 
 **Data:** 06/05/2026  
 **Repositório:** [https://github.com/rangelro/Coleta-Premiada.git](https://github.com/rangelro/Coleta-Premiada)  
