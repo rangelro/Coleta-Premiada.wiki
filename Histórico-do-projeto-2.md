@@ -40,6 +40,8 @@
 | Representação da arquitetura de software utilizada | Rangel | . | . |
 | Definição do processo de software a ser utilizado, sendo importante detalhar como será conduzido | Rangel  | . | . |
 | Acrescentar no documento da atividade anterior uma seçāo com o planejamento inicial dos endpoints do(s) serviço(s) | Enzo| . | . |
+| Implementar endpoints de microserviço de coleta | Heitor | . | . |
+| Implementar comunicação com RabbitMQ do microserviço | Heitor | . | . |
 
 
 ## 🔚 Finalizadas
@@ -79,4 +81,4 @@
 
 | Data | Alterações | Responsável |
 |------|-------------|--------------|
-| 06/05/2026 | Criação do documento e registro das tarefas atuais | Luis Felipe |
+| 07/05/2026 | Criação do documento e registro das tarefas atuais | Luis Felipe |
