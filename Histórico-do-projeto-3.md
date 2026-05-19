@@ -1,6 +1,6 @@
 # Projeto Integrador Distribuidos — Registro de Progresso
 
-**Data:** 06/05/2026  
+**Data:** 16/05/2026  
 **Repositório:** [https://github.com/rangelro/Coleta-Premiada.git](https://github.com/rangelro/Coleta-Premiada)  
 **Project Board:** [Organização de Issues](https://github.com/users/rangelro/projects/2)
 
@@ -81,4 +81,4 @@
 
 | Data | Alterações | Responsável |
 |------|-------------|--------------|
-| 07/05/2026 | Criação do documento e registro das tarefas atuais | Luis Felipe |
+| 16/05/2026 | Criação do documento e registro das tarefas atuais | Luis Felipe |
