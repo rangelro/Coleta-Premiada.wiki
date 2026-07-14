@@ -407,7 +407,7 @@ Fontes:
 
 O diagrama apresenta as entidades principais do Core e do MS, suas cardinalidades e as duas integrações assíncronas: réplica de imóveis e ingestão de coletas.
 
-![Diagrama de classes](../functional_vision/diagramas/diagrama_classes.png)
+<img width="1233" height="923" alt="caso_de_uso_coleta" src="https://github.com/user-attachments/assets/225b17d1-bd88-4a2f-8825-e1e6350a3a9b" />
 
 Fonte versionável:
 
@@ -418,19 +418,19 @@ Fonte versionável:
 
 #### Contexto
 
-![C4 - Contexto](../architecture/c4/png/context.png)
+<img width="851" height="632" alt="C4_coleta_premiada-Contexto drawio (2)" src="https://github.com/user-attachments/assets/621f94e9-c435-44ef-a63a-151538a6346e" />
 
 #### Containers
 
-![C4 - Containers](../architecture/c4/png/containers.png)
+<img width="1411" height="1131" alt="C4_coleta_premiada-Containers-Definitivo drawio" src="https://github.com/user-attachments/assets/11b3475b-48cb-4f5c-95e6-d5e16286ddae" />
 
 #### Componentes do Core
 
-![C4 - Componentes do Core](../architecture/c4/png/components-core.png)
+<img width="1511" height="1002" alt="C4_coleta_premiada-Components-core-Definitivo drawio" src="https://github.com/user-attachments/assets/d22adb69-cde3-4f44-a9d7-b47202db28d7" />
 
 #### Componentes do MS
 
-![C4 - Componentes do MS](../architecture/c4/png/components-ms.png)
+<img width="712" height="869" alt="C4_coleta_premiada-Components-MS-coleta-Definitivo drawio" src="https://github.com/user-attachments/assets/35adaab6-00e0-4ad4-81d3-40d83b0c84b2" />
 
 Fontes PlantUML em `docs/architecture/c4/`.
 
