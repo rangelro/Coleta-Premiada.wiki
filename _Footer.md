@@ -395,7 +395,7 @@ O programa também define pontuação mínima para benefício e se permite acúm
 
 ### Casos de uso
 
-![Diagrama de casos de uso](../functional_vision/diagramas/casos_de_uso.png)
+<img width="1233" height="923" alt="caso_de_uso_coleta" src="https://github.com/user-attachments/assets/225b17d1-bd88-4a2f-8825-e1e6350a3a9b" />
 
 Fontes:
 
@@ -407,7 +407,8 @@ Fontes:
 
 O diagrama apresenta as entidades principais do Core e do MS, suas cardinalidades e as duas integrações assíncronas: réplica de imóveis e ingestão de coletas.
 
-<img width="1233" height="923" alt="caso_de_uso_coleta" src="https://github.com/user-attachments/assets/225b17d1-bd88-4a2f-8825-e1e6350a3a9b" />
+![Diagrama de casos de uso](../functional_vision/diagramas/classe.png)
+
 
 Fonte versionável:
 
