@@ -395,7 +395,7 @@ O programa também define pontuação mínima para benefício e se permite acúm
 
 ### Casos de uso
 
-<img width="1233" height="923" alt="caso_de_uso_coleta" src="https://github.com/user-attachments/assets/225b17d1-bd88-4a2f-8825-e1e6350a3a9b" />
+<img width="2713" height="977" alt="C4_coleta_premiada-Caso de Uso drawio" src="https://github.com/user-attachments/assets/efe0cd4d-8811-4696-bf3a-e0479007456c" />
 
 Fontes:
 
