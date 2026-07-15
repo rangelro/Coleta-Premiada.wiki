@@ -503,8 +503,17 @@ O frontend escuta na porta interna `3000` e implementa `/api/metrics`. O job cor
 ### Dashboards
 
 - `coleta-premiada.json`
+
+<img width="1600" height="900" alt="DashGrafanajpeg" src="https://github.com/user-attachments/assets/f1a7afc6-a6fe-442f-9c37-2c383633f63c" />
+
 - `cp-collection-ms.json`
+
+<img width="1600" height="900" alt="DashGrafanajpeg" src="https://github.com/user-attachments/assets/f1a7afc6-a6fe-442f-9c37-2c383633f63c" />
+
 - `coleta-premiada-frontend.json`
+
+<img width="1600" height="900" alt="grafana" src="https://github.com/user-attachments/assets/b15de136-bd55-42c4-a65b-7d169f6373a0" />
+
 
 ### Alertas
 
